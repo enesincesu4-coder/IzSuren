@@ -1,7 +1,0 @@
-R3 portable footprint library. All 46 component instances use 13 SMD footprints; every pad is Top Layer with zero drill. No 3D bodies are claimed.
-Passives/diodes/inductor and primitive templates: aKaReZa75/Altium-Library, GPL-3.0: https://github.com/aKaReZa75/Altium-Library
-Original 2D geometry retained; 3D bodies omitted for a self-contained library.
-U1 and Q1/Q2: existing project vendor footprints extracted from LM25116MHX_NOPB and AOD4184A integrated libraries supplied with the project.
-C21/C22 F12 and C23 E7: pad geometry from Panasonic AAB8000COL10,31-Oct-2025. Pin1 positive.
-J1/J2: DORABO DB2062B family M0 drawing,20-Jun-2024; two SMD pads per potential.
-Source generator build.py and structured_storage.ps1 in Verification-R3.
