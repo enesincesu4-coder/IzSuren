@@ -1,0 +1,12 @@
+History/
+__Previews/
+Project Logs*/
+Project Outputs*/
+*.PrjPcbStructure
+*.PrjScrStructure
+*.DsnWrk
+*.LOG
+*.~*
+Backup*/
+Verification*/
+IzSuren-Guc-Kayip-Hesabi*
